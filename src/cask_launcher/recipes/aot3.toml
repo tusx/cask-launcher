@@ -1,0 +1,17 @@
+schema = 1
+id = "aot3"
+
+[game]
+directory = "games/aot3"
+executable = "Game.exe"
+
+[proton]
+directory = "tools/proton"
+# Replace this placeholder using cask-launch check --print-pins.
+sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+
+[flatpak]
+app = "app/net.lutris.Lutris/x86_64/stable"
+runtime = "runtime/org.gnome.Platform/x86_64/48"
+app_commit = "0000000000000000000000000000000000000000000000000000000000000000"
+runtime_commit = "0000000000000000000000000000000000000000000000000000000000000000"
