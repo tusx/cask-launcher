@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Cake Launcher
+Exec=cake-ui
+Icon=io.github.cakelauncher.Cake
+Categories=Utility;
+Terminal=false

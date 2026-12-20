@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Cake Launcher</title>
+  <desc id="desc">A cake with pale pink frosting and a plum play symbol.</desc>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#291C36"/>
+  <path d="M31 60c0-8 6-14 14-14h38c8 0 14 6 14 14v32H31Z" fill="#E99B75"/>
+  <path d="M31 63c0-9 6-17 14-17h38c8 0 14 8 14 17v7h-8c-4 0-5-5-9-5s-5 5-10 5H57c-5 0-6-5-10-5s-5 5-9 5h-7Z" fill="#FFD9DF"/>
+  <path d="M56 58a3 3 0 0 1 4.5-2.6l17 10a3 3 0 0 1 0 5.2l-17 10a3 3 0 0 1-4.5-2.6Z" fill="#291C36"/>
+  <path d="M24 94h80" stroke="#FFF0E3" stroke-width="6" stroke-linecap="round"/>
+  <path d="M64 26v11" stroke="#FFD9DF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M58.5 25c0-3.5 3.3-6.5 5.5-10 2.2 3.5 5.5 6.5 5.5 10a5.5 5.5 0 0 1-11 0Z" fill="#FFD081"/>
+</svg>

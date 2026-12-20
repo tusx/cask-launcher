@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+c++ -std=c++17 -fPIC -O2 ui.cpp $(pkg-config --cflags --libs Qt6Widgets) -o "$1"

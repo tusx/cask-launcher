@@ -1,0 +1,78 @@
+{
+  "app-id": "io.github.cakelauncher.CakeCLI",
+  "runtime": "org.freedesktop.Platform",
+  "runtime-version": "25.08",
+  "sdk": "org.freedesktop.Sdk",
+  "sdk-extensions": [
+    "org.freedesktop.Sdk.Extension.rust-stable"
+  ],
+  "command": "cake",
+  "build-options": {
+    "append-path": "/usr/lib/sdk/rust-stable/bin",
+    "env": {
+      "CARGO_HOME": "/run/build/cake/cargo-home"
+    },
+    "no-debuginfo": true
+  },
+  "modules": [
+    {
+      "name": "cake",
+      "buildsystem": "simple",
+      "build-commands": [
+        "mkdir -p .cargo && cp offline.toml .cargo/config.toml && cargo build --release --frozen",
+        "install -Dm755 target/release/cake /app/bin/cake",
+        "install -Dm755 target/release/cake-demo /app/bin/cake-demo",
+        "install -Dm644 demo.json /app/share/cake/demo.json",
+        "install -Dm644 COPYING /app/share/licenses/cake/COPYING",
+        "install -Dm644 LICENSING.md /app/share/licenses/cake/LICENSING.md"
+      ],
+      "sources": [
+        "crates.json",
+        {
+          "type": "file",
+          "path": "Cargo.toml"
+        },
+        {
+          "type": "file",
+          "path": "Cargo.lock"
+        },
+        {
+          "type": "file",
+          "path": "offline.toml"
+        },
+        {
+          "type": "file",
+          "path": "main.rs"
+        },
+        {
+          "type": "file",
+          "path": "mcp.rs"
+        },
+        {
+          "type": "file",
+          "path": "portal.rs"
+        },
+        {
+          "type": "file",
+          "path": "source.rs"
+        },
+        {
+          "type": "file",
+          "path": "demo.rs"
+        },
+        {
+          "type": "file",
+          "path": "demo.json"
+        },
+        {
+          "type": "file",
+          "path": "COPYING"
+        },
+        {
+          "type": "file",
+          "path": "LICENSING.md"
+        }
+      ]
+    }
+  ]
+}
